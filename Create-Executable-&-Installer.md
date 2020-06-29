@@ -1,6 +1,6 @@
 ## Windows
 
-- exewrap
+- sbt-native-packager
 - Inno Setup
 
 ## macOS
