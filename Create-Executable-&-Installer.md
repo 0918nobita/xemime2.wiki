@@ -5,8 +5,10 @@
 
 ## macOS
 
-https://qiita.com/ioue/items/9d1681286c50f8e7e98d
+- jlink
+- [create-dmg](https://github.com/create-dmg/create-dmg)
 
 ## Linux
 
-- deb
+- jlink
+- dpkg-deb
